@@ -33,3 +33,41 @@ div.exercise-item:nth-of-type(4)::before {
 div.exercise-item:nth-of-type(4){
      border-left: 5px solid green;
 }
+.goals-section .goal-input-group input,
+.goals-section .goal-input-group select {
+  border: 1px solid #ccc;  
+  padding: 8px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.goals-container .goal-input-group input:focus,
+.goals-containeer .goal-input-group select:focus {
+  border-color: blue; 
+  box-shadow: 0 8px 5p blue;
+  outline: none;
+
+}
+
+.save-btn{
+    background-color: violet;
+}
+.save-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);}
+
+section.progress-section div.progress-fill::after {
+  content: "65%";
+  font-weight: bold;
+  font-size: 16px;
+  color: white;}
+
+.nav-footer .nav-item:hover {
+background-color: #333;
+color: #2979ff;}
+
+.nav-footer .nav-item:first-child {
+  background-color: #333;
+  color: #2979ff;
+}
