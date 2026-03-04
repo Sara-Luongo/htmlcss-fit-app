@@ -1,0 +1,14 @@
+section.stats-container div:first-child>span.stat-number::before {
+  content: "🔥";
+  display: block;}
+  
+  .stats-container .stats-grid:nth-of-type(3){
+  background-color: rgb(122, 58, 183);
+  }
+
+  .stats-container .stats-grid:nth-of-type(3) .stat-number {
+  color: white;}
+  .stats-container .stats-grid:nth-of-type(3) .stat-label {
+  color: white;}
+
+  
